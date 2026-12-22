@@ -24,17 +24,21 @@ else:
 
 #4
 num=10
-print(num+=5)
-print(num-=3)
-print(num*2)
-print(num/4)
+num+=5
+print(num)
+num-=3
+num(num)
+num*=2
+print(num)
+num/=4
+print(num)
 
 #5
-c=int(input("Enter a first number: "))
-d=int(input("Enter a second number: "))
-if c&d > 0:
-    print("True")
-if c|d >50:
-    print("True")
-if c&d/5:
-    print("True")
+c = int(input("Enter first number: "))
+d = int(input("Enter second number: "))
+
+print("Both are positive:", c > 0 and d > 0)
+
+print("At least one is greater than 50:", c > 50 or d > 50)
+
+print("Both are divisible by 5:", c % 5 == 0 and d % 5 == 0)
